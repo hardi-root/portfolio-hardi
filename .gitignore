@@ -1,0 +1,21 @@
+# Dépendances et fichiers générés
+node_modules/
+dist/
+*.local
+
+# Journaux
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Variables d'environnement et secrets : ne JAMAIS les publier
+.env
+.env.*
+!.env.example
+
+# Éditeur / système
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
