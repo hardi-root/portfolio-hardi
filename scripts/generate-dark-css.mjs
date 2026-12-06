@@ -127,7 +127,7 @@ function darkDecl(cls, hover) {
   return null;
 }
 
-const esc = (s) => s.replace(/([:/.\[\]%])/g, '\\$1');
+const esc = (s) => s.replace(/([:/.\[\]%\\])/g, '\\$1');
 
 function walk(dir, out = []) {
   for (const name of readdirSync(dir)) {
